@@ -6,6 +6,8 @@ Deterministic, no network, reads nothing outside this repository.
 
 import os
 
+# The joke lands because the alarm flips the usual deal: instead of waking you up, it waits for you to convince it you're awake first, then punishes the delay by snoozing on its own — petty payback for the sleep it was meant to protect.
+
 ENTRY_LINE = "My alarm snoozed itself because I hadn't unlocked my phone to prove I was awake."
 
 OUTPUT_PATH = "/output/entry.txt"
